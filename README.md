@@ -14,11 +14,11 @@ x install rail
 
 ## Code insight
 
-Total: **138,039** lines of code across **543** files in the top 5 languages.
+Total: **141,814** lines of code across **562** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 137,183 | 989 | 10,372 | 521 |
+| Rust | 140,933 | 1,005 | 10,682 | 540 |
 | Sql | 270 | 72 | 35 | 12 |
 | Sh | 180 | 25 | 22 | 3 |
 | Toml | 180 | 17 | 17 | 5 |
@@ -37,22 +37,22 @@ Total: **138,039** lines of code across **543** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 136 · **Forks**: 9 · **Open issues**: 75 · **Contributors**: 5
+- **Stars**: 136 · **Forks**: 9 · **Open issues**: 79 · **Contributors**: 5
 
 ## Totals (cumulative)
 
-- **Releases**: 18 · **Merged PRs**: 136 · **Open PRs**: 23 · **Closed issues**: 68 · **Open issues**: 7 · **Commits**: 956
+- **Releases**: 18 · **Merged PRs**: 157 · **Open PRs**: 5 · **Closed issues**: 69 · **Open issues**: 10 · **Commits**: 1002
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-30 | 12 | 64 | 23 | 9 | 6 | 0 |
-| last60d | 2026-09-30 | 18 | 136 | 23 | 68 | 7 | 0 |
-| 90d | 2026-08-31 | 18 | 136 | 23 | 68 | 7 | 0 |
-| last180d | 2026-06-02 | 18 | 136 | 23 | 68 | 7 | 0 |
-| 360d | 2025-12-04 | 18 | 136 | 23 | 68 | 7 | 0 |
-| last720d | 2024-12-09 | 18 | 136 | 23 | 68 | 7 | 956 |
+| 30d | 2026-10-31 | 11 | 85 | 5 | 9 | 9 | 60 |
+| last60d | 2026-10-01 | 18 | 157 | 5 | 69 | 10 | 816 |
+| 90d | 2026-09-01 | 18 | 157 | 5 | 69 | 10 | 816 |
+| last180d | 2026-06-03 | 18 | 157 | 5 | 69 | 10 | 816 |
+| 360d | 2025-12-05 | 18 | 157 | 5 | 69 | 10 | 816 |
+| last720d | 2024-12-10 | 18 | 157 | 5 | 69 | 10 | 1002 |
 
 ## Release assets
 
@@ -73,4 +73,4 @@ Install metadata for rail lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261129.yml` · 2026-11-29T08:08:24Z._
+_Snapshot: `data/card/261130.yml` · 2026-11-30T09:28:31Z._
