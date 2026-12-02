@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 13044933,
       "digest": "sha256:292c8adc2643b7b319090c2158b0069108cd952653a9ff7cd1076879da006e59",
-      "download_count": 13,
+      "download_count": 15,
       "created_at": "2026-11-28T13:24:58Z",
       "updated_at": "2026-11-28T13:24:59Z",
       "browser_download_url": "https://github.com/vitosans/rail/releases/download/v0.11.0/rail-v0.11.0-x86_64-unknown-linux-gnu.tar.gz"
