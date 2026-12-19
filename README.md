@@ -41,18 +41,18 @@ Total: **141,814** lines of code across **562** files in the top 5 languages.
 
 ## Totals (cumulative)
 
-- **Releases**: 18 · **Merged PRs**: 157 · **Open PRs**: 1 · **Closed issues**: 69 · **Open issues**: 10 · **Commits**: 1002
+- **Releases**: 18 · **Merged PRs**: 157 · **Open PRs**: 2 · **Closed issues**: 69 · **Open issues**: 10 · **Commits**: 1002
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-18 | 1 | 29 | 0 | 2 | 8 | 36 |
-| last60d | 2026-10-19 | 17 | 111 | 1 | 35 | 10 | 361 |
-| 90d | 2026-09-19 | 18 | 157 | 1 | 69 | 10 | 816 |
-| last180d | 2026-06-21 | 18 | 157 | 1 | 69 | 10 | 816 |
-| 360d | 2025-12-23 | 18 | 157 | 1 | 69 | 10 | 816 |
-| last720d | 2024-12-28 | 18 | 157 | 1 | 69 | 10 | 1002 |
+| 30d | 2026-11-19 | 1 | 29 | 1 | 2 | 8 | 36 |
+| last60d | 2026-10-20 | 17 | 111 | 2 | 35 | 10 | 361 |
+| 90d | 2026-09-20 | 18 | 157 | 2 | 69 | 10 | 816 |
+| last180d | 2026-06-22 | 18 | 157 | 2 | 69 | 10 | 816 |
+| 360d | 2025-12-24 | 18 | 157 | 2 | 69 | 10 | 816 |
+| last720d | 2024-12-29 | 18 | 157 | 2 | 69 | 10 | 1002 |
 
 ## Release assets
 
@@ -73,4 +73,4 @@ Install metadata for rail lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261218.yml` · 2026-12-18T06:29:38Z._
+_Snapshot: `data/card/261219.yml` · 2026-12-19T06:09:05Z._
