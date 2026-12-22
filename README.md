@@ -37,7 +37,7 @@ Total: **141,881** lines of code across **562** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 145 · **Forks**: 9 · **Open issues**: 81 · **Contributors**: 5
+- **Stars**: 146 · **Forks**: 9 · **Open issues**: 81 · **Contributors**: 5
 
 ## Totals (cumulative)
 
@@ -47,12 +47,12 @@ Total: **141,881** lines of code across **562** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-21 | 1 | 31 | 0 | 3 | 9 | 40 |
-| last60d | 2026-10-22 | 17 | 113 | 1 | 36 | 11 | 162 |
-| 90d | 2026-09-22 | 18 | 159 | 1 | 70 | 11 | 820 |
-| last180d | 2026-06-24 | 18 | 159 | 1 | 70 | 11 | 820 |
-| 360d | 2025-12-26 | 18 | 159 | 1 | 70 | 11 | 820 |
-| last720d | 2024-12-31 | 18 | 159 | 1 | 70 | 11 | 1009 |
+| 30d | 2026-11-22 | 1 | 31 | 0 | 3 | 9 | 40 |
+| last60d | 2026-10-23 | 17 | 113 | 1 | 36 | 11 | 162 |
+| 90d | 2026-09-23 | 18 | 159 | 1 | 70 | 11 | 820 |
+| last180d | 2026-06-25 | 18 | 159 | 1 | 70 | 11 | 820 |
+| 360d | 2025-12-27 | 18 | 159 | 1 | 70 | 11 | 820 |
+| last720d | 2025-01-01 | 18 | 159 | 1 | 70 | 11 | 1009 |
 
 ## Release assets
 
@@ -73,4 +73,4 @@ Install metadata for rail lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261221.yml` · 2026-12-21T06:37:38Z._
+_Snapshot: `data/card/261222.yml` · 2026-12-22T07:08:22Z._
