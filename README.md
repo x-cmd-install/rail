@@ -14,14 +14,14 @@ x install rail
 
 ## Code insight
 
-Total: **141,881** lines of code across **562** files in the top 5 languages.
+Total: **157,534** lines of code across **619** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 140,933 | 1,005 | 10,682 | 540 |
-| Sql | 270 | 72 | 35 | 12 |
+| Rust | 156,517 | 1,179 | 12,143 | 594 |
+| Sql | 325 | 79 | 39 | 15 |
+| Toml | 194 | 17 | 19 | 5 |
 | Sh | 180 | 25 | 22 | 3 |
-| Toml | 180 | 17 | 17 | 5 |
 | Python | 125 | 1 | 17 | 2 |
 
 ## Source
@@ -31,38 +31,38 @@ Total: **141,881** lines of code across **562** files in the top 5 languages.
 
 ## Release
 
-- **Latest**: `v0.11.0` (2026-11-28)
-- **Last commit**: 2026-12-19
+- **Latest**: `v0.13.1` (2026-12-28)
+- **Last commit**: 2026-12-28
 - **Assets in release**: 5
 
 ## Popularity
 
-- **Stars**: 146 · **Forks**: 10 · **Open issues**: 81 · **Contributors**: 5
+- **Stars**: 146 · **Forks**: 11 · **Open issues**: 102 · **Contributors**: 6
 
 ## Totals (cumulative)
 
-- **Releases**: 18 · **Merged PRs**: 159 · **Open PRs**: 1 · **Closed issues**: 70 · **Open issues**: 11 · **Commits**: 1009
+- **Releases**: 22 · **Merged PRs**: 177 · **Open PRs**: 2 · **Closed issues**: 85 · **Open issues**: 17 · **Commits**: 1159
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-26 | 1 | 31 | 0 | 3 | 9 | 40 |
-| last60d | 2026-10-27 | 15 | 99 | 1 | 24 | 11 | 162 |
-| 90d | 2026-09-27 | 18 | 159 | 1 | 70 | 11 | 820 |
-| last180d | 2026-06-29 | 18 | 159 | 1 | 70 | 11 | 820 |
-| 360d | 2025-12-31 | 18 | 159 | 1 | 70 | 11 | 820 |
-| last720d | 2025-01-05 | 18 | 159 | 1 | 70 | 11 | 1009 |
+| 30d | 2026-11-28 | 5 | 40 | 2 | 15 | 16 | 122 |
+| last60d | 2026-10-29 | 18 | 108 | 2 | 29 | 17 | 189 |
+| 90d | 2026-09-29 | 22 | 177 | 2 | 85 | 17 | 945 |
+| last180d | 2026-07-01 | 22 | 177 | 2 | 85 | 17 | 945 |
+| 360d | 2026-01-02 | 22 | 177 | 2 | 85 | 17 | 945 |
+| last720d | 2025-01-07 | 22 | 177 | 2 | 85 | 17 | 1159 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
-| [rail-v0.11.0-aarch64-apple-darwin.tar.gz](https://github.com/vitosans/rail/releases/download/v0.11.0/rail-v0.11.0-aarch64-apple-darwin.tar.gz) | 10.4 MiB | `native/darwin/arm64` |
-| [rail-v0.11.0-aarch64-unknown-linux-gnu.tar.gz](https://github.com/vitosans/rail/releases/download/v0.11.0/rail-v0.11.0-aarch64-unknown-linux-gnu.tar.gz) | 12.6 MiB | `native/linux/arm64/glibc` |
-| [rail-v0.11.0-x86_64-apple-darwin.tar.gz](https://github.com/vitosans/rail/releases/download/v0.11.0/rail-v0.11.0-x86_64-apple-darwin.tar.gz) | 10.7 MiB | `native/darwin/x64` |
-| [rail-v0.11.0-x86_64-unknown-linux-gnu.tar.gz](https://github.com/vitosans/rail/releases/download/v0.11.0/rail-v0.11.0-x86_64-unknown-linux-gnu.tar.gz) | 12.4 MiB | `native/linux/x64/glibc` |
-| [SHA256SUMS](https://github.com/vitosans/rail/releases/download/v0.11.0/SHA256SUMS) | 436 B | `other` |
+| [rail-v0.13.1-aarch64-apple-darwin.tar.gz](https://github.com/vitosans/rail/releases/download/v0.13.1/rail-v0.13.1-aarch64-apple-darwin.tar.gz) | 16.6 MiB | `native/darwin/arm64` |
+| [rail-v0.13.1-aarch64-unknown-linux-gnu.tar.gz](https://github.com/vitosans/rail/releases/download/v0.13.1/rail-v0.13.1-aarch64-unknown-linux-gnu.tar.gz) | 18.9 MiB | `native/linux/arm64/glibc` |
+| [rail-v0.13.1-x86_64-apple-darwin.tar.gz](https://github.com/vitosans/rail/releases/download/v0.13.1/rail-v0.13.1-x86_64-apple-darwin.tar.gz) | 17.1 MiB | `native/darwin/x64` |
+| [rail-v0.13.1-x86_64-unknown-linux-gnu.tar.gz](https://github.com/vitosans/rail/releases/download/v0.13.1/rail-v0.13.1-x86_64-unknown-linux-gnu.tar.gz) | 18.7 MiB | `native/linux/x64/glibc` |
+| [SHA256SUMS](https://github.com/vitosans/rail/releases/download/v0.13.1/SHA256SUMS) | 436 B | `other` |
 
 ## Improve this data
 
@@ -73,4 +73,4 @@ Install metadata for rail lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261226.yml` · 2026-12-26T06:49:09Z._
+_Snapshot: `data/card/261228.yml` · 2026-12-28T07:43:27Z._
