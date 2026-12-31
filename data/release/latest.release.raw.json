@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 17814475,
       "digest": "sha256:ed84219936e1f2ee20b951dc452f5e17a7c6f81a6bdc4f3cfd04087fcc5dd455",
-      "download_count": 3,
+      "download_count": 4,
       "created_at": "2026-12-28T23:17:40Z",
       "updated_at": "2026-12-28T23:17:51Z",
       "browser_download_url": "https://github.com/vitosans/rail/releases/download/v0.14.3/rail-v0.14.3-aarch64-apple-darwin.tar.gz"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 19932106,
       "digest": "sha256:8834a71af65b788e0093e5dc7581c2caabc10fb4dc63250b35c00cb0e4fcb3fd",
-      "download_count": 9,
+      "download_count": 11,
       "created_at": "2026-12-28T23:17:40Z",
       "updated_at": "2026-12-28T23:17:42Z",
       "browser_download_url": "https://github.com/vitosans/rail/releases/download/v0.14.3/rail-v0.14.3-x86_64-unknown-linux-gnu.tar.gz"
