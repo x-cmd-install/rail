@@ -47,12 +47,12 @@ Total: **164,374** lines of code across **642** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-02 | 8 | 34 | 0 | 22 | 13 | 244 |
-| last60d | 2026-11-02 | 17 | 94 | 0 | 33 | 15 | 311 |
-| 90d | 2026-10-03 | 26 | 191 | 0 | 99 | 15 | 1067 |
-| last180d | 2026-07-05 | 26 | 191 | 0 | 99 | 15 | 1067 |
-| 360d | 2026-01-06 | 26 | 191 | 0 | 99 | 15 | 1067 |
-| last720d | 2025-01-11 | 26 | 191 | 0 | 99 | 15 | 1311 |
+| 30d | 2026-12-03 | 8 | 34 | 0 | 22 | 13 | 244 |
+| last60d | 2026-11-03 | 15 | 83 | 0 | 33 | 15 | 311 |
+| 90d | 2026-10-04 | 26 | 191 | 0 | 99 | 15 | 1067 |
+| last180d | 2026-07-06 | 26 | 191 | 0 | 99 | 15 | 1067 |
+| 360d | 2026-01-07 | 26 | 191 | 0 | 99 | 15 | 1067 |
+| last720d | 2025-01-12 | 26 | 191 | 0 | 99 | 15 | 1311 |
 
 ## Release assets
 
@@ -73,4 +73,4 @@ Install metadata for rail lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/270101.yml` · 2027-01-01T07:57:23Z._
+_Snapshot: `data/card/270102.yml` · 2027-01-02T07:17:22Z._
